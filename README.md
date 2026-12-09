@@ -24,16 +24,13 @@
 
 ## 下载与安装
 
+**[轻启安装器官网](https://quietstart.store/)**
+
+在官网选择对应平台的安装器，按页面指引安装或升级轻启。
+
 **1.2.8 正式版**：[下载轻启 HAP](https://github.com/thx853068675-dev/quietstart/releases/download/v1.2.8/quietstart-1.2.8.hap) · [更新说明](https://github.com/thx853068675-dev/quietstart/releases/tag/v1.2.8)
 
 **1.2.9-beta 测试版（129001）**：[下载轻启 HAP](https://github.com/thx853068675-dev/quietstart/releases/download/v1.2.9-beta-129001/quietstart-1.2.9-beta-129001.hap) · [更新说明](https://github.com/thx853068675-dev/quietstart/releases/tag/v1.2.9-beta-129001)
-
-- **手机端**：从[轻启·安装器发布页](https://github.com/thx853068675-dev/QSStore/releases/latest)下载无签名 HAP，使用自己的开发者身份为目标设备签名并侧载安装器；打开安装器，从本地导入轻启 HAP，签名并安装。
-- **电脑端**：从[桌面助手发布页](https://github.com/thx853068675-dev/quietstart-installer/releases/latest)下载对应平台的助手，连接手机，导入最新轻启 HAP 后重新签名安装。
-
-本次发布仅提供轻启 HAP 与校验文件。无签名 HAP 不能直接安装；安装器需先自行签名侧载。
-
-原“小白·轻启”已弃用。完整步骤见 [安装与升级说明](docs/INSTALL.md)。
 
 ## 自己制作工具包
 
