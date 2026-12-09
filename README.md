@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://qm.qq.com/q/apWirjBLuo"><img src="https://img.shields.io/badge/QQ-%E5%8A%A0%E5%85%A5%E7%BE%A4%E7%BB%84-438875?style=flat&amp;label=QQ+%E4%BA%A4%E6%B5%81%E7%BE%A4&amp;labelColor=2475A5&amp;color=DBEDE2&amp;logo=qq&amp;logoColor=FFFFFF" alt="加入 QQ 交流群 1125359809" width="178" height="26" /></a>
+  <a href="https://qm.qq.com/q/oStSTbnPdS"><img src="https://img.shields.io/badge/QQ-%E5%8A%A0%E5%85%A5%E7%BE%A4%E7%BB%84-438875?style=flat&amp;label=QQ+%E4%BA%A4%E6%B5%81%E7%BE%A4&amp;labelColor=2475A5&amp;color=DBEDE2&amp;logo=qq&amp;logoColor=FFFFFF" alt="加入 QQ 交流群 1126392265" width="178" height="26" /></a>
   &nbsp;
   <a href="https://t.me/+AEaSqM1kw4lmMmQ1"><img src="https://img.shields.io/badge/Telegram-%E5%8A%A0%E5%85%A5%E7%BE%A4%E7%BB%84-438875?style=flat&amp;label=Telegram&amp;labelColor=2475A5&amp;color=DFEFF7&amp;logo=telegram&amp;logoColor=FFFFFF" alt="加入 Telegram 交流群" width="173" height="26" /></a>
 </p>
@@ -49,7 +49,7 @@
 
 [Telegram 交流群](https://t.me/+AEaSqM1kw4lmMmQ1)
 
-**QQ群号：1125359809** · [点击加入 QQ 群](https://qm.qq.com/q/apWirjBLuo)
+**QQ群号：1126392265** · [点击加入 QQ 群](https://qm.qq.com/q/oStSTbnPdS)
 
 ## 重生之我还是码农
 
